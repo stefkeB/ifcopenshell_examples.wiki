@@ -69,7 +69,7 @@ In the `__init__` method, we prepare a `QTreeWidget` which provides us with a tr
 
 This gives us an empty tree which fills the stretchable window.
 
-![Empty Window](https://github.com/stefkeB/ifcopenshell_examples/blob/main/GUI/ifc_treeviewer.png)
+![Empty Window](https://github.com/stefkeB/ifcopenshell_examples/blob/main/GUI/ifc_treeviewer_empty.png)
 
 In the `load_file` method we send the filename we got from the command line 
 
