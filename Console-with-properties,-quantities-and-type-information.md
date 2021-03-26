@@ -58,7 +58,7 @@ def print_entity(entity, level):
 
 After that, we have to distinguish between the different specialisations of this relationship:
 
--  `IfcRelDefinesByType` is the class the relates an element (actually all classes derived from `IfcObject`) with a type. In that case, we retrieve the type and recursively call the print_entity method.
+-  `IfcRelDefinesByType` is the class the relates an element (actually all classes derived from `IfcObject`) with a type. In that case, we retrieve the type and recursively call the `print_entity` method.
 -  `IfcRelDefinesByProperties` is another variant, which is used to link an `IfcPropertySetDefinition` to an `IfcObject`. This definition is than retrieved via the `.RelatingPropertyDefinition` attribute.
 
 
