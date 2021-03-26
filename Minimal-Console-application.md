@@ -168,7 +168,7 @@ IfcOpenHouse [IfcProject]
 
 
 That's it. You can now test this code with other files using the same code.
-Here is the full listing or you can [download the file here](https://github.com/stefkeB/ifcopenshell_examples/main/Console/minimal.py).
+Here is the full listing or you can [download the file here](https://github.com/stefkeB/ifcopenshell_examples/blob/main/Console/minimal.py).
 
 
 ```python
