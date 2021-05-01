@@ -1,1 +1,1 @@
-Go to the next page [6. Displaying the geometry in 3D](https://github.com/stefkeB/ifcopenshell_examples/wiki/6.-Displaying-the-geometry-in-3D)
+A big thanks to the IfcOpenShell library and the many people contributing with code, but also examples.
